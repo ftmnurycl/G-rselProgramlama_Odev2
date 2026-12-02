@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GörselProgramlama_Odev2.MainPage"
+             BackgroundColor="#FAF8F5"
+             Title="Ana Sayfa">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="0">
+
+            <!-- Üst Adaçayı Yeşili Kapak Alanı -->
+            <Grid HeightRequest="140" BackgroundColor="#588157">
+                <Label Text="HOŞ GELDİNİZ"
+                       TextColor="#E6EDE8"
+                       FontSize="12"
+                       FontAttributes="Bold"
+                       CharacterSpacing="2"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Start"
+                       Margin="0,24,0,0" />
+            </Grid>
+
+            <!-- Kapak Üzerine Binen Profil Fotoğrafı (Kenar Kesilmesi Olmayan Çerçeve) -->
+            <Border Stroke="#FAF8F5"
+                    StrokeThickness="5"
+                    Padding="3"
+                    BackgroundColor="#3A5A40"
+                    HeightRequest="166"
+                    WidthRequest="166"
+                    HorizontalOptions="Center"
+                    Margin="0,-83,0,0">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="28" />
+                </Border.StrokeShape>
+                <Border.Shadow>
+                    <Shadow Brush="#344E41" Offset="0,8" Radius="18" Opacity="0.18" />
+                </Border.Shadow>
+
+                <Border StrokeThickness="0"
+                        HeightRequest="150"
+                        WidthRequest="150">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="22" />
+                    </Border.StrokeShape>
+                    <Image Source="profil.jpeg"
+                           Aspect="AspectFill"
+                           HeightRequest="150"
+                           WidthRequest="150" />
+                </Border>
+            </Border>
+
+            <!-- Öğrenci Bilgileri Bölümü -->
+            <VerticalStackLayout Padding="24,18,24,24" Spacing="16">
+
+                <VerticalStackLayout Spacing="6" HorizontalOptions="Center">
+                    <Label Text="Fatma Nur Yücel"
+                           FontSize="26"
+                           FontAttributes="Bold"
+                           TextColor="#283618"
+                           HorizontalTextAlignment="Center" />
+
+                    <Border BackgroundColor="#E6EDE8"
+                            StrokeThickness="0"
+                            Padding="16,6"
+                            HorizontalOptions="Center">
+                        <Border.StrokeShape>
+                            <RoundRectangle CornerRadius="20" />
+                        </Border.StrokeShape>
+                        <Label Text="Bilgisayar Mühendisliği Bölümü"
+                               FontSize="14"
+                               FontAttributes="Bold"
+                               TextColor="#3A5A40" />
+                    </Border>
+                </VerticalStackLayout>
+
+                <!-- Üniversite ve Ders Bilgi Kartı -->
+                <Border BackgroundColor="#FFFFFF"
+                        Stroke="#E2DDD5"
+                        StrokeThickness="1"
+                        Padding="20">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="18" />
+                    </Border.StrokeShape>
+
+                    <VerticalStackLayout Spacing="12">
+                        <Grid ColumnDefinitions="*, Auto">
+                            <Label Text="Üniversite"
+                                   TextColor="#6B705C"
+                                   FontSize="14" />
+                            <Label Grid.Column="1"
+                                   Text="Bartın Üniversitesi"
+                                   TextColor="#283618"
+                                   FontAttributes="Bold"
+                                   FontSize="14" />
+                        </Grid>
+
+                        <BoxView HeightRequest="1" Color="#F0ECE3" />
+
+                        <Grid ColumnDefinitions="*, Auto">
+                            <Label Text="Ders Kodu"
+                                   TextColor="#6B705C"
+                                   FontSize="14" />
+                            <Label Grid.Column="1"
+                                   Text="BSM352 - Görsel Programlama"
+                                   TextColor="#283618"
+                                   FontAttributes="Bold"
+                                   FontSize="14" />
+                        </Grid>
+                    </VerticalStackLayout>
+                </Border>
+
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

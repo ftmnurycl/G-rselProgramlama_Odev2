@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="GörselProgramlama_Odev2.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:GörselProgramlama_Odev2"
+    Shell.FlyoutBehavior="Flyout"
+    Shell.BackgroundColor="#3A5A40"
+    Shell.ForegroundColor="#FAF8F5"
+    Shell.TitleColor="#FAF8F5"
+    FlyoutBackgroundColor="#FAF8F5"
+    Title="GörselProgramlama_Odev2">
+
+    <!-- Sol Açılır Menü Üst Başlık Tasarımı (Adaçayı & Sıcak Krem) -->
+    <Shell.FlyoutHeader>
+        <Grid BackgroundColor="#344E41" Padding="24,40,24,28">
+            <VerticalStackLayout Spacing="6">
+                <Border BackgroundColor="#588157"
+                        StrokeThickness="0"
+                        Padding="10,4"
+                        HorizontalOptions="Start">
+                    <Border.StrokeShape>
+                        <RoundRectangle CornerRadius="8" />
+                    </Border.StrokeShape>
+                    <Label Text="BSM352 • GÖRSEL PROGRAMLAMA"
+                           TextColor="#FAF8F5"
+                           FontSize="11"
+                           FontAttributes="Bold" />
+                </Border>
+                <Label Text="Çok Amaçlı Araçlar"
+                       TextColor="#FAF8F5"
+                       FontSize="22"
+                       FontAttributes="Bold"
+                       Margin="0,4,0,0" />
+                <Label Text="Kredi, VKİ ve Renk Hesaplama"
+                       TextColor="#DAD7CD"
+                       FontSize="13" />
+            </VerticalStackLayout>
+        </Grid>
+    </Shell.FlyoutHeader>
+
+    <!-- Menü Öğeleri -->
+    <FlyoutItem Title="Ana Sayfa">
+        <ShellContent
+            Title="Ana Sayfa"
+            ContentTemplate="{DataTemplate local:MainPage}"
+            Route="MainPage" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Kredi Hesaplama">
+        <ShellContent
+            Title="Kredi Hesaplama"
+            ContentTemplate="{DataTemplate local:KrediHesaplamaPage}"
+            Route="KrediHesaplamaPage" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Vücut Kitle İndeksi (VKİ)">
+        <ShellContent
+            Title="Vücut Kitle İndeksi"
+            ContentTemplate="{DataTemplate local:VkiHesaplamaPage}"
+            Route="VkiHesaplamaPage" />
+    </FlyoutItem>
+
+    <FlyoutItem Title="Renk Seçici">
+        <ShellContent
+            Title="Renk Seçici"
+            ContentTemplate="{DataTemplate local:RenkSeciciPage}"
+            Route="RenkSeciciPage" />
+    </FlyoutItem>
+
+</Shell>

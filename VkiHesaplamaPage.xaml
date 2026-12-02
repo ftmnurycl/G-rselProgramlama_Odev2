@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GörselProgramlama_Odev2.VkiHesaplamaPage"
+             BackgroundColor="#FAF8F5"
+             Title="Vücut Kitle İndeksi">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="16">
+
+            <!-- Üst Dinamik Sonuç Gösterge Kartı -->
+            <Border x:Name="CardSonuc"
+                    BackgroundColor="#344E41"
+                    StrokeThickness="0"
+                    Padding="24">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="24" />
+                </Border.StrokeShape>
+                <Border.Shadow>
+                    <Shadow Brush="#344E41" Offset="0,8" Radius="18" Opacity="0.16" />
+                </Border.Shadow>
+
+                <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
+                    <Label Text="VÜCUT KİTLE İNDEKSİNİZ"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="#A3B18A"
+                           CharacterSpacing="1.2"
+                           HorizontalTextAlignment="Center" />
+
+                    <Label x:Name="LblVkiDeger"
+                           Text="24.22"
+                           FontSize="46"
+                           FontAttributes="Bold"
+                           TextColor="#22C55E"
+                           HorizontalTextAlignment="Center" />
+
+                    <Border x:Name="BadgeDurum"
+                            BackgroundColor="#14532D"
+                            StrokeThickness="0"
+                            Padding="18,8"
+                            HorizontalOptions="Center">
+                        <Border.StrokeShape>
+                            <RoundRectangle CornerRadius="14" />
+                        </Border.StrokeShape>
+                        <Label x:Name="LblVkiDurum"
+                               Text="Normal Kilolu"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               TextColor="#86EFAC"
+                               HorizontalTextAlignment="Center" />
+                    </Border>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Bağımsız Kilo Seçim Kartı -->
+            <Border BackgroundColor="#FFFFFF"
+                    Stroke="#E2DDD5"
+                    StrokeThickness="1"
+                    Padding="20">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="20" />
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="10">
+                    <Grid ColumnDefinitions="*, Auto">
+                        <Label Text="Kilo (kg)"
+                               FontSize="16"
+                               FontAttributes="Bold"
+                               TextColor="#283618"
+                               VerticalOptions="Center" />
+                        <Border Grid.Column="1"
+                                BackgroundColor="#E6EDE8"
+                                StrokeThickness="0"
+                                Padding="14,6">
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="12" />
+                            </Border.StrokeShape>
+                            <Label x:Name="LblKilo"
+                                   Text="70.0 kg"
+                                   FontSize="15"
+                                   FontAttributes="Bold"
+                                   TextColor="#3A5A40" />
+                        </Border>
+                    </Grid>
+
+                    <Slider x:Name="SliderKilo"
+                            Minimum="30"
+                            Maximum="200"
+                            Value="70"
+                            MinimumTrackColor="#588157"
+                            MaximumTrackColor="#DAD7CD"
+                            ThumbColor="#3A5A40"
+                            ValueChanged="OnVkiParametreChanged" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Bağımsız Boy Seçim Kartı -->
+            <Border BackgroundColor="#FFFFFF"
+                    Stroke="#E2DDD5"
+                    StrokeThickness="1"
+                    Padding="20">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="20" />
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="10">
+                    <Grid ColumnDefinitions="*, Auto">
+                        <Label Text="Boy (cm)"
+                               FontSize="16"
+                               FontAttributes="Bold"
+                               TextColor="#283618"
+                               VerticalOptions="Center" />
+                        <Border Grid.Column="1"
+                                BackgroundColor="#E6EDE8"
+                                StrokeThickness="0"
+                                Padding="14,6">
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="12" />
+                            </Border.StrokeShape>
+                            <Label x:Name="LblBoy"
+                                   Text="170 cm"
+                                   FontSize="15"
+                                   FontAttributes="Bold"
+                                   TextColor="#3A5A40" />
+                        </Border>
+                    </Grid>
+
+                    <Slider x:Name="SliderBoy"
+                            Minimum="100"
+                            Maximum="230"
+                            Value="170"
+                            MinimumTrackColor="#588157"
+                            MaximumTrackColor="#DAD7CD"
+                            ThumbColor="#3A5A40"
+                            ValueChanged="OnVkiParametreChanged" />
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
