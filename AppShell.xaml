@@ -22,16 +22,11 @@
                     <Border.StrokeShape>
                         <RoundRectangle CornerRadius="8" />
                     </Border.StrokeShape>
-                    <Label Text="BSM352 • GÖRSEL PROGRAMLAMA"
+                    <Label Text="GÖRSEL PROGRAMLAMA"
                            TextColor="#FAF8F5"
                            FontSize="11"
                            FontAttributes="Bold" />
                 </Border>
-                <Label Text="Çok Amaçlı Araçlar"
-                       TextColor="#FAF8F5"
-                       FontSize="22"
-                       FontAttributes="Bold"
-                       Margin="0,4,0,0" />
                 <Label Text="Kredi, VKİ ve Renk Hesaplama"
                        TextColor="#DAD7CD"
                        FontSize="13" />
